@@ -1,2 +1,2 @@
 StableApproach by Axel Reinemuth  
-Download, Support: https://discord.gg/XXsmTcMcWV
+[Join Discord for download and support](https://discord.gg/XXsmTcMcWV) 
