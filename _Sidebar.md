@@ -2,4 +2,4 @@
   * [Installation](https://github.com/Clamb94/StableApproach/wiki/Installation)
   * [First Steps](https://github.com/Clamb94/StableApproach/wiki/First-Steps)
   * [Settings](https://github.com/Clamb94/StableApproach/wiki/Settings)
-    * [TODO](TODO)
+    * [Requirements](https://github.com/Clamb94/StableApproach/wiki/Settings:-Requirements)
