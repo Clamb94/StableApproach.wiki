@@ -10,5 +10,6 @@ https://discord.gg/XXsmTcMcWV
 → Close X-Plane  
 → Place the folder "StableApproach" into `X-Plane 11/Resources/plugins/`  
 &nbsp;&nbsp;&nbsp;&nbsp;The folder structure should then look like this `X-Plane 11/Resources/plugins/StableApproach/64/...`  
-→ Run X-Plane, a welcome message should show up  
+→ Run X-Plane, a welcome message should show up   
+→ _READ_ The message :)  
 → Fly  
