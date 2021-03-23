@@ -12,7 +12,9 @@ After starting X-Plane, this window will show up at the top and show if you have
 If the _version number_ is written in green, StableApproach is up to date. If it stays white, it was not able to check for updates.   
  (Make sure _online mode_ is enabled in the general settings window!)  
 
-After the airport and navigation database has been loaded into StableApproach, the green _READY_ indication will show up and the window will disappear within 5 seconds.
+After the airport and navigation database has been loaded into StableApproach, the green _READY_ indication will show up and the window will disappear within 5 seconds.  
+You are now ready to fly.
+
 
 
 
