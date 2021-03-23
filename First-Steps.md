@@ -15,9 +15,11 @@ If the _version number_ is written in green, StableApproach is up to date. If it
 After the airport and navigation database has been loaded into StableApproach, the green _READY_ indication will show up and the window will disappear within 5 seconds.  
 You are now ready to fly.
 
+## First flight
 
+If you use an aircraft for the first time with StableApproach, this window will show up:
+<img src="https://user-images.githubusercontent.com/17512695/112196850-bd191a80-8c0b-11eb-90d6-672a030a8066.PNG">
 
-
-
+You can close the window and are ready to go!
 
 
