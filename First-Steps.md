@@ -22,4 +22,13 @@ If you use an aircraft for the first time with StableApproach, this window will 
 
 You can close the window and are ready to go!
 
+## Report
+After landing, when reaching taxi speed, a short report like this will show up:  
+but hopefully it will show _STABLE_ :)  
+<img src="https://user-images.githubusercontent.com/17512695/112132434-e9607700-8bca-11eb-9384-0ab924610a90.PNG">  
+
+In this case my Approach speed was not within limits and I forgot to put the _ENGINE START SWICHTES_ to _CONT_ (B737).  
+By pressing the _SHOW MORE_ button, you can see a _way_ longer report with much more details!
+
+
 
