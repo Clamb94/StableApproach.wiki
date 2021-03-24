@@ -1,6 +1,7 @@
 ### Requirements
 → Windows only  
 → X-Plane 11.20 & newer (64-bit only)  
+→ Works with all aircraft, including add-ons
 
 ### Download
 During the beta-phase, download will only be possible via Discord:
