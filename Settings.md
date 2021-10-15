@@ -25,7 +25,7 @@ Those are all options which are aircraft specific.
 #### Check heights 
 * At this height (ft) above touchdown point the recording starts.  
 * Different heights can be set depending on type of approach
-* Manually select check heights using **Plugins->StableApproach->Active Check height** menu
+* Manually select check heights using **Plugins-> StableApproach-> Active Check height** menu
 
 #### Requirements
 * Shows the list of requirements which must be met at certain points during approach. 
