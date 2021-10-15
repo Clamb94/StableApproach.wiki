@@ -37,5 +37,14 @@ During this approach however, my sink rate was too high, and I moved the flaps b
 Had an unstable approach  yourself? No problem!
 Move your mouse over the failed requirements to see a description.
 
+To see an much more detailed report, simply click on the SHOW MORE button. If the short report window already disappeared, you can always see it again via **Plugins->StableApproach->Detailed report()**
+
+This landing with the Zibo B738 in Miami was stable, since there is no orange "WARNING" at the bottom. However, I made a bounced landing, which StableApproach warns me about. 
+Also, just as an information, the autopilot was engaged below check height.
+
+<img src="https://user-images.githubusercontent.com/17512695/137486581-0c8ad43c-01fe-4368-a20e-2e04e705e5d4.PNG">  
+
+
+
 
 
