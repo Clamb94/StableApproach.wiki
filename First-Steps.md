@@ -26,7 +26,7 @@ You can close the window and are ready to go!
 
 ## Report
 After landing, when reaching taxi speed, a short report like this will show up:
-In this case, the landing was _STABLE_ with a touchdown rate of 91 ft/min and maximum vertical acceleration of 1.2G during touchdown.
+In this case, the landing was _STABLE_ with a touchdown rate of 91 ft/min and maximum vertical acceleration of 1.2G during touchdown. Also, it shows me that this was an autoland. _White_ messages are "information only" message. They do NOT mean you did something wrong.
 
 <img src="https://user-images.githubusercontent.com/17512695/137484819-3ff12d3d-2231-46c4-aa5d-3fab2245c453.PNG">  
 
