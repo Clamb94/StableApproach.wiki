@@ -31,6 +31,7 @@ In this case, the landing was _STABLE_ with a touchdown rate of 91 ft/min and ma
 <img src="https://user-images.githubusercontent.com/17512695/137484819-3ff12d3d-2231-46c4-aa5d-3fab2245c453.PNG">  
 
 During this approach however, my sink rate was too high, and I moved the flaps below check height, both of which causes the approach to become _UNSTABLE_ : 
+
 <img src="https://user-images.githubusercontent.com/17512695/137485248-99fd5e2f-7cc3-4cb5-a0a2-03c1428efc87.PNG">  
 
 Had an unstable approach  yourself? No problem!
