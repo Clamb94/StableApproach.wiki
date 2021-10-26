@@ -1,0 +1,36 @@
+StableApproach uses aircraft specific profiles to support different approach requirements, depending on aircraft type.
+
+For several add-on aircraft, StableApproach can download profiles from this GitHub server. 
+Here is a list of profiles available at the moment:
+
+### FlightFactor
+:heavy_check_mark: B757 (all variants)\
+:heavy_check_mark: B767 (all variants)\
+:heavy_check_mark: B777 (all variants)\
+:heavy_check_mark: A359
+
+### Zibo
+:heavy_check_mark: B737
+
+### Toliss
+:heavy_check_mark: A319\
+:heavy_check_mark: A321\
+:heavy_check_mark: A346
+
+### IniBuilds
+:heavy_check_mark: A310\
+:heavy_check_mark: A300
+
+### Magknight
+:heavy_check_mark: B789
+
+### Sparky
+:heavy_check_mark: B744 v2\
+_Version 1 is **not** supported anymore_
+
+### Default / Laminar
+:x: B738\
+:x: B744\
+StableApproach can't tell the difference between the default 737/747 and zibo 737/sparky 747.
+Only those free add-ons are supported
+
