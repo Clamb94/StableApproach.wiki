@@ -3,6 +3,9 @@ StableApproach uses aircraft specific profiles to support different approach req
 For several add-on aircraft, StableApproach can download profiles from this GitHub server. 
 Here is a list of profiles available at the moment:
 
+`Your favorite aircraft is not yet on the list?`\
+[Join our Discord](http://discord.stableapproach.net/) and head to the #aircraft-profiles channel, or send me a PM on Discord!
+
 ### FlightFactor
 :heavy_check_mark: B757 (all variants)\
 :heavy_check_mark: B767 (all variants)\
