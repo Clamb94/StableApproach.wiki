@@ -13,7 +13,7 @@ Here is a list of profiles available at the moment:
 :heavy_check_mark: A359
 
 ### Zibo
-:heavy_check_mark: B737
+:heavy_check_mark: B738
 
 ### Toliss
 :heavy_check_mark: A319\
