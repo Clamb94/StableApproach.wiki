@@ -24,8 +24,12 @@ Here is a list of profiles available at the moment:
 :heavy_check_mark: A310\
 :heavy_check_mark: A300
 
+### Felis
+:heavy_check_mark: B742
+
 ### Magknight
-:heavy_check_mark: B789
+:heavy_check_mark: B789\
+_Note: It's required to set the approach speed in the MCP_
 
 ### Sparky
 :heavy_check_mark: B744 v2\
