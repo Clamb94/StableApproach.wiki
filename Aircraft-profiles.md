@@ -25,11 +25,12 @@ Here is a list of profiles available at the moment:
 :heavy_check_mark: A300
 
 ### Felis
-:heavy_check_mark: B742
+:heavy_check_mark: B742\
+_Note: It's required to set the approach speed in the MCP._\
+_Stay within -5/+10 knots of this speed._
 
 ### Magknight
-:heavy_check_mark: B789\
-_Note: It's required to set the approach speed in the MCP_
+:heavy_check_mark: B789
 
 ### Sparky
 :heavy_check_mark: B744 v2\
