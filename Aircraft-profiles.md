@@ -4,7 +4,9 @@ For several add-on aircraft, StableApproach can download profiles from this GitH
 Here is a list of profiles available at the moment:
 
 `Your favorite aircraft is not yet on the list?`\
-[Join our Discord](http://discord.stableapproach.net/) and head to the #aircraft-profiles channel, or send me a PM on Discord!
+[Join our Discord](http://discord.stableapproach.net/) and head to the #aircraft-profiles channel, or send me a PM on Discord!\
+Even when there is no profile available, StableApproach will still work fine. A default profile with some basic settings will be loaded.
+
 
 ### FlightFactor
 :heavy_check_mark: B757 (all variants)\
@@ -31,6 +33,10 @@ _Stay within -5/+10 knots of this speed._
 
 ### Magknight
 :heavy_check_mark: B789
+
+### FlyJSim
+:heavy_check_mark: Q4XP\
+_Note: Very basic profile only. Not many datarefs available to read. Needs update from devs_
 
 ### Sparky
 :heavy_check_mark: B744 v2\
