@@ -36,10 +36,24 @@ A: This means, the G-force during touchdown was high. However, small aircraft li
 
 ***
 
+**Q: I'm not getting a report after landing**\
+A: First of all, make sure the report is actually supposed to show up automatically. `Plugins->StableApproach->Settings->General`\
+The "at gate" options shows the report when all engines have been shut down and the beacon/anti collision light is OFF.\
+Second, reports only get generated when landing on a runway.\
+Also, have look in the Log to and check if there any errors: `Plugins -> StableApproach -> Debug -> Log`
 
-**Q: Can I see my old reports?t**\
+
+***
+
+**Q: Can I see my old reports?**\
 A: Yes! Open the detailed report window `Plugins -> StableApproach -> Detailed report(s)` and press the "LOAD" button on the top left.\
 (The "short report" window will always show the latest report available)
+
+***
+
+**Q: What happens if I go around or make an touch and go?**\
+A: Go-arounds will not be detected. The aircraft needs to make ground contact for a report to be generated.\
+In case of a touch & go, a report should show up.
 
 ***
 
