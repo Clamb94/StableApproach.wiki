@@ -19,5 +19,11 @@ A: At the moment, StableApproach considers a 3° approach path as normal. Only w
 
 ***
 
+**Q: I'm always getting a HARD LANDING (G) on smaller (general aviation) aircraft**\
+A: This means, the G-force during touchdown was high. However, small aircraft like C152, C172, PA32 etc. don't have a very good suspension, compared to airliners. The default-values are designed for larger aircraft. You can manually remove those requirements by going to:\
+Plugins->StableApproach->Settings->Aircraft. In the requirements list, select the "Touchdown g-force" Group and DELETE it on the right side.
+
+***
+
 Any other questions?\
 Join our [Discord](http://discord.stableapproach.net/)
