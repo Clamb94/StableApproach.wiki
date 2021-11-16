@@ -14,6 +14,17 @@ A: Move your mouse cursor over the failed requirement (like _approach speed_). A
 
 ***
 
+**Q: What is a check height?**\
+A: At this height above the runway the aircraft has to be _stable_. This normally means:
+- Landing configuration (gear, flaps, speedbrakes)
+- Speed within -5/+10kn of target approach speed (Vapp)
+- For ILS approach: Within 1 dot of LOC/GS
+
+By default, check height is set to 1000ft above runway threshold elevation (ARTE).\
+In real life, most airlines use either 500ft or 1000ft.
+
+***
+
 **Q: I got a _high sinkrate_ warning, but the approach required a high sinkrate**\
 A: At the moment, StableApproach considers a 3° approach path as normal. Only when flying an ILS approach, StableApproach can detect a steeper approach. This does not work with RNP or non-precision approaches (yet). In those cases the warning can be ignored.
 
