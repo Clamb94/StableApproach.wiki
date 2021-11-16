@@ -4,8 +4,7 @@
 → Works with all aircraft, including add-ons
 
 ### Download
-During the beta-phase, download will only be possible via Discord:
-https://discord.gg/XXsmTcMcWV
+[https://github.com/Clamb94/StableApproach/releases](https://github.com/Clamb94/StableApproach/releases)
 
 ### Installation
 → Close X-Plane  
