@@ -1,8 +1,13 @@
 Starting with Version 1.1, StableApproach allows virtual airlines (**VAs**) to create their own aircraft profiles.
 ## Setup for VA members
-If you don't have StableApproach installed yet, see here:
-
-## Setup for VA
+If you don't have StableApproach installed yet, see here: [Installation](https://github.com/Clamb94/StableApproach/wiki/Installation)\
+When you have StableApproach installed and running successfully:
+1) In X-Plane, open `Plugins->StableApproach->Settings`
+2) _General_ tab: You'll find a text box to enter your VAs GitHub repository name, like: `{va_username}/StableApproach`
+3) `Apply + Save`, a green `OK` should appear next to the text box, indication a successful connection
+4) You can close the settings window, everything else is automatic
+ 
+## Setup a new VA
 1) To register a VA to be used with StableApproach, please create a free GitHub account for your VA. I recommend selecting your VA name as a username, since your members have to enter this username into StableApproach.\
 In this documentation, I'll use `{va_username}` as the GitHub username of your account.
 2) After registering an account, you need to create a **FORK** from this GitHub **repository**. A _fork_ is basically a copy of a present repository.\
