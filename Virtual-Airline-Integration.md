@@ -19,5 +19,5 @@ To create your own fork of the StableApproach config, simply press the `Fork` bu
 See below for explanation of this file
 
 ### plugin_version.json
-This file contains config
+//TODO
 
