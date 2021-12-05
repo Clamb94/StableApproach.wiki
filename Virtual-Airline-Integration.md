@@ -4,7 +4,7 @@ If you don't have StableApproach installed yet, see here: [Installation](https:/
 When you have StableApproach installed and running successfully:
 1) In X-Plane, open `Plugins->StableApproach->Settings`
 2) _General_ tab: You'll find a text box to enter your VAs GitHub repository name, like: `{va_username}/StableApproach`
-3) `Apply + Save`, a green `OK` should appear next to the text box, indication a successful connection
+3) `Apply + Save`, a green `OK` should appear next to the text box, indicating a successful connection
 4) You can close the settings window, everything else is automatic
  
 ## Setup a new VA
