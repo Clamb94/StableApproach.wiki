@@ -29,5 +29,11 @@ This file is loaded when StableApproach launches and is used to activate/deactiv
 `aircraft_profiles.use_custom`: `false` or `true`. true = Uses the VAs aircraft profiles (if available) located in the `aircraftConfigs` folder in your fork. \
 `aircraft_profiles.revert_to_default`: `false` or `true`. true = If there is no profile available for this aircraft in your `aircraftConfigs` folder, it will try downloading the "official" StableApproach profile for this aircraft
 
+### VA aircraft profiles
+//TODO
+
+### Receive landing reports
+StableApproach can send the generated report to any serer of your choice, allowing it to be integrated into your VAs management/reporting system. \
+//TODO
 
 
