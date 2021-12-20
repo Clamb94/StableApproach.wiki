@@ -18,7 +18,11 @@ To create your own fork of the StableApproach config, simply press the `Fork` bu
 `{va_username}/StableApproach` \
 `forked from Clamb94/StableApproach`\
 4) Different VAs may support different features of StableApproach. Those features are defined in the plugin_version.json\
-See below for explanation of this file
+See below for explanation of this file\
+\
+Note: Your fork contains at least two so-called "branches", called MAIN and BETA.\
+These are basically two independent versions of all files. When using a beta version of StableApproach (e.g. 1.2.0-beta.4), it will use the files within your BETA branch. Stable-releases of StableApproach (e.g. 1.2.0) will use the MAIN branch of your fork. \
+There may be an additional ALPHA fork, this one is only used for internal testing and can be ignored.
 
 ### plugin_version.json
 As different VAs may support different StableApproach features, each VA can define it own settings within the `plugin_version.json` file within their own fork.
