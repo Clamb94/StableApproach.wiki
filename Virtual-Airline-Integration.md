@@ -1,4 +1,4 @@
-Starting with Version 1.1, StableApproach allows virtual airlines (**VAs**) to create their own aircraft profiles.
+Starting with Version 1.2, StableApproach allows virtual airlines (**VAs**) to create their own aircraft profiles.
 ## Setup for VA members
 If you don't have StableApproach installed yet, see here: [Installation](https://github.com/Clamb94/StableApproach/wiki/Installation)\
 When you have StableApproach installed and running successfully:
