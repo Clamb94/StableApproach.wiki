@@ -33,7 +33,7 @@ This file is loaded when StableApproach launches and is used to activate/deactiv
 In case your VA uses other stabilized approach criteria as those defined by default within StableApproach, you can offer your own profiles to your members. Make sure to set `va.aircraft_profiles.use_custom` in the `plugin_version.json` to `true`.
 StableApproach will then use the profiles provided within your own fork.
 
-### Receive landing reports
+### Receive reports
 StableApproach can send the generated report to any serer of your choice, allowing it to be integrated into your VAs management/reporting system. \
 \
 Special thanks to [@FatihKoz](https://github.com/FatihKoz) for his integration into phpVMS v7.\
