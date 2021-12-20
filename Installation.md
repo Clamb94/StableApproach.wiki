@@ -22,4 +22,5 @@
 StableApproach is not (yet) verified as an "official" application for macOS, which causes a warning when trying to launch X-Plane with StableApproach installed on recent macOS versions.
 Unfortunately, you can't just ignore this warning, the plugin will not load.
 Therefore, please follow these steps to launch X-Plane for the first time after installing StableApproach:
-[https://support.apple.com/en-en/guide/mac-help/mh40616/12.0/mac/12.0](https://support.apple.com/en-en/guide/mac-help/mh40616/12.0/mac/12.0)
+[https://support.apple.com/en-en/guide/mac-help/mh40616/12.0/mac/12.0](https://support.apple.com/en-en/guide/mac-help/mh40616/12.0/mac/12.0)\
+(Becoming a "verified" Apple developer would cost me 100USD/year, which is not feasible for me at the moment)
