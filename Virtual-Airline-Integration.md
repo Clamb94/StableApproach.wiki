@@ -14,9 +14,9 @@ In general, configuration files and aircraft profiles are stored and managed on 
 In this documentation, I'll use `{va_username}` as the GitHub username of your account.
 2) After registering an account, you need to create a **FORK** from this GitHub **repository**. A _fork_ is basically a copy of a present repository.\
 To create your own fork of the StableApproach config, simply press the `Fork` button on the top right of this page.
-3) The site which opens is your fork, at the top right, it should show:\
+3) The site which opens is your fork, at the top left, it should show:\
 `{va_username}/StableApproach` \
-`forked from Clamb94/StableApproach`
+`forked from Clamb94/StableApproach`\
 4) Different VAs may support different features of StableApproach. Those features are defined in the plugin_version.json\
 See below for explanation of this file
 
@@ -30,10 +30,19 @@ This file is loaded when StableApproach launches and is used to activate/deactiv
 `aircraft_profiles.revert_to_default`: `false` or `true`. true = If there is no profile available for this aircraft in your `aircraftConfigs` folder, it will try downloading the "official" StableApproach profile for this aircraft
 
 ### VA aircraft profiles
-//TODO
+In case your VA uses other stabilized approach criteria as those defined by default within StableApproach, you can offer your own profiles to your members. Make sure to set `va.aircraft_profiles.use_custom` in the `plugin_version.json` to `true`.
+StableApproach will then use the profiles provided within your own fork.
 
 ### Receive landing reports
 StableApproach can send the generated report to any serer of your choice, allowing it to be integrated into your VAs management/reporting system. \
-//TODO
+\
+Special thanks to [@FatihKoz](https://github.com/FatihKoz) for his integration into phpVMS v7.\
+If your VA is using phpVMS v7, make sure to check out [his integration for StableApproach](https://github.com/FatihKoz/DisposableBasic#stable-approach-plugin-support).
+
+If you want to receive reports on your own VA management system, that's possible as well!\
+StableApproach sends the report as an HTTPS POST request, formatted as JSON, to any server of your choice.\
+Feel free to contact me on Discord for more details :)
+
+
 
 
