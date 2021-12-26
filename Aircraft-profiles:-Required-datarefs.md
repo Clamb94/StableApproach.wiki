@@ -6,7 +6,7 @@ To looks for datarefs, I recommend the excellent free [DataRefTool by Lee Baker]
 Some 3rd party aircraft use X-Plane default datarefs, but some don't. In the following list I'll write down the default dataref, so you can look if it's working fine, or you need to look for another.
 
 --------
-### Required datarefs
+### Required
 1) ILS frequency. Default: `sim/cockpit/radios/nav1_freq_hz`
 2) LOC deviation in dots. Default: `sim/cockpit/radios/nav1_hdef_dot`
 3) GS deviation in dots. Default: `sim/cockpit/radios/nav1_vdef_dot`\
@@ -23,7 +23,7 @@ There might be multiple datarefs for this, one for each autopilot (e.g. AP1 and 
 I need the values of this dataref when flaps are in a valid position for a normal landing.\
 Note: There have been issues reported when using an axis on your joystick as a flap input. Make sure to set the flap position using buttons or via the 3D cockpit
 
-### Optional datarefs
+### Optional
 1) Vapp, Vref or VLS.
 This can be used to check if the approach speed is within range.\
 Otherwise: Current selected speed in the MCP/FCU
