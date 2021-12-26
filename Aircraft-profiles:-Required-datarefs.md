@@ -1,9 +1,10 @@
 I'm happy to add new aircraft profiles for everyone to use for more 3rd party aircraft.\
 For that, I need to know some datarefs which are required for StableApproach to work properly.\
 The following lists shows datarefs which are _required_ for an aircraft to work and some which are _optional_.\
-To looks for datarefs, I recommend the excellent free [DataRefTool by Lee Baker](https://github.com/leecbaker/datareftool/releases).\
+To looks for datarefs, I recommend the excellent free [DataRefTool by Lee Baker](https://github.com/leecbaker/datareftool/releases).
 
-Some 3rd party aircraft use X-Plane default datarefs, but some don't. In the following list I'll write down the default dataref, so you can look if it's working fine, or you need to look for another.\
+Some 3rd party aircraft use X-Plane default datarefs, but some don't. In the following list I'll write down the default dataref, so you can look if it's working fine, or you need to look for another.
+
 --------
 ### Required datarefs
 1) ILS frequency. Default: `sim/cockpit/radios/nav1_freq_hz`
