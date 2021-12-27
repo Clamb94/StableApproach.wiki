@@ -21,7 +21,7 @@ To create your own fork of the StableApproach config, simply press the `Fork` bu
 See below for explanation of this file\
 \
 Note: Your fork contains at least two so-called "branches", called MAIN and BETA.\
-These are basically two independent versions of all files. When using a beta version of StableApproach (e.g. 1.2.0-beta.4), it will use the files within your BETA branch. Stable-releases of StableApproach (e.g. 1.2.0) will use the MAIN branch of your fork. \
+These are basically two independent versions of all files. **When using a beta version of StableApproach (e.g. 1.2.0-beta.4), it will use the files within your BETA branch. Stable-releases of StableApproach (e.g. 1.2.0) will use the MAIN branch of your fork.** \
 There may be an additional ALPHA fork, this one is only used for internal testing and can be ignored.
 
 ### plugin_version.json
