@@ -36,7 +36,10 @@ _Stay within -5/+10 knots of this speed._
 
 ### FlyJSim
 :heavy_check_mark: Q4XP\
-_Note: Very basic profile only. Not many datarefs available to read. Needs update from devs_
+_Note: Very basic profile only. Not many datarefs available to read. Needs update from devs_\
+:heavy_check_mark: B732\
+:heavy_check_mark: B722\
+_Note: Approach speed must be within MCP selected speed -5/10 kn_
 
 ### Sparky
 :heavy_check_mark: B744 v2\
