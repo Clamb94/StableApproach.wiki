@@ -17,6 +17,9 @@ Even when there is no profile available, StableApproach will still work fine. A 
 ### Zibo
 :heavy_check_mark: B738
 
+### LevelUp
+:heavy_check_mark: B736 - B739
+
 ### Toliss
 :heavy_check_mark: A319\
 :heavy_check_mark: A321\
@@ -39,11 +42,17 @@ _Stay within -5/+10 knots of this speed._
 _Note: Very basic profile only. Not many datarefs available to read. Needs update from devs_\
 :heavy_check_mark: B732\
 :heavy_check_mark: B722\
-_Note: Approach speed must be within MCP selected speed -5/10 kn_
+_Note: It's required to set the approach speed in the MCP._\
+_Stay within -5/+10 knots of this speed._
 
 ### Sparky
 :heavy_check_mark: B744 v2\
 _Version 1 is **not** supported anymore_
+
+### Hot Start
+:heavy_check_mark: CL60\
+_Note: It's required to set the approach speed in the MCP._\
+_Stay within -5/+10 knots of this speed._
 
 ### Default / Laminar
 :x: B738\
