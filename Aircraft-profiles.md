@@ -54,6 +54,9 @@ _Version 1 is **not** supported anymore_
 _Note: It's required to set the approach speed in the MCP._\
 _Stay within -5/+10 knots of this speed._
 
+### Just Flight
+:heavy_check_mark: B462/B463
+
 ### Default / Laminar
 :x: B738\
 :x: B744\
