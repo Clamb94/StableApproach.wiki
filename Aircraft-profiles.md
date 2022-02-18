@@ -13,6 +13,7 @@ Even when there is no profile available, StableApproach will still work fine. A 
 :heavy_check_mark: B767 (all variants)\
 :heavy_check_mark: B777 (all variants)\
 :heavy_check_mark: A359
+:heavy_check_mark: A320
 
 ### Zibo
 :heavy_check_mark: B738
@@ -55,7 +56,16 @@ _Note: It's required to set the approach speed in the MCP._\
 _Stay within -5/+10 knots of this speed._
 
 ### Just Flight
-:heavy_check_mark: B462/B463
+:heavy_check_mark: BAE 146 (all variants)
+
+### IXEG
+:heavy_check_mark: B733
+
+### JarDesign
+:heavy_check_mark: BA330
+
+### Rotate
+:heavy_check_mark: MD80
 
 ### Default / Laminar
 :x: B738\
