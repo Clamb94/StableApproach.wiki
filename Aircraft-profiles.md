@@ -34,7 +34,7 @@ Even when there is no profile available, StableApproach will still work fine. A 
 | B767 | ✔️ | Flight Factor | All variants |
 | B777 | ✔️ | Flight Factor | All variants |
 | B789 | ✔️ | Magknight | |
-| C172 | ✔️ | Laminar<br>Airfoillabs | Very basic profile.<br>Check height 500ft in IMC and 300ft in VMC |
+| C172 | 🟡 | Laminar<br>Airfoillabs | Very basic profile.<br>Check height 500ft in IMC and 300ft in VMC |
 | CL60 | ✔️ | Hot Start | |
 | MD80 | ✔️ | Rotate | |
 | Q4XP | 🟡 | FlyJSim | Basic profile, needs update from developer |
