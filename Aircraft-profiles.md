@@ -23,7 +23,7 @@ Even when there is no profile available, StableApproach will still work fine. A 
 | B463 | ✔️ | JustFlight (Thandra) | BAe146-300, RJ-100 |
 | B722 | 🟡 | FlyJSim | Set approach speed in MCP |
 | B732 | 🟡 | FlyJSim | Set approach speed in MCP |
-| B733 | ✔️ | IXEG | |
+| B733 | 🟡 | IXEG | Set approach speed in MCP |
 | B736 | ✔️ | LevelUP | |
 | B737 | ✔️ | LevelUP | |
 | B738 | ✔️ | Zibo, LevelUP | |
@@ -36,7 +36,7 @@ Even when there is no profile available, StableApproach will still work fine. A 
 | B789 | ✔️ | Magknight | |
 | C172 | 🟡 | Laminar<br>Airfoillabs | Very basic profile.<br>Check height 500ft in IMC and 300ft in VMC |
 | CL60 | ✔️ | Hot Start | |
-| MD80 | ✔️ | Rotate | |
+| MD80 | 🟡 | Rotate | Set approach speed in MCP |
 | Q4XP | 🟡 | FlyJSim | Basic profile, needs update from developer |
 
 Incompatible aircraft:
