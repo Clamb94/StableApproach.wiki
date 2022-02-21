@@ -8,68 +8,44 @@ Here is a list of profiles available at the moment:
 Even when there is no profile available, StableApproach will still work fine. A default profile with some basic settings will be loaded.
 
 
-### FlightFactor
-:heavy_check_mark: B757 (all variants)\
-:heavy_check_mark: B767 (all variants)\
-:heavy_check_mark: B777 (all variants)\
-:heavy_check_mark: A359
-:heavy_check_mark: A320
+| ICAO Code | State | Developer | Details/Notes |
+| :--- |  :---: | :---: | ---: |
+| A300 | ✔️ | iniBuilds | |
+| A310 | ✔️ | iniBuilds | |
+| A319 | ✔️ | ToLiss | |
+| A320 | ✔️ | Flight Factor | |
+| A321 | ✔️ | ToLiss | including NEO |
+| A330 | ✔️ | JAR Design | |
+| A346 | ✔️ | ToliSs | |
+| A359 | ✔️ | Flight Factor | |
+| B461 | ✔️ | JustFlight (Thandra) | BAe146-100, RJ-70 |
+| B462 | ✔️ | JustFlight (Thandra) | BAe146-200, RJ-85 |
+| B463 | ✔️ | JustFlight (Thandra) | BAe146-300, RJ-100 |
+| B722 | 🟡 | FlyJSim | Set approach speed in MCP |
+| B732 | 🟡 | FlyJSim | Set approach speed in MCP |
+| B733 | ✔️ | IXEG | |
+| B736 | ✔️ | LevelUP | |
+| B737 | ✔️ | LevelUP | |
+| B738 | ✔️ | Zibo, LevelUP | |
+| B739 | ✔️ | LevelUP | |
+| B742 | 🟡 | Felis | Set approach speed in MCP |
+| B744 | ✔️ | Sparky | v2 only |
+| B757 | ✔️ | Flight Factor | All variants |
+| B767 | ✔️ | Flight Factor | All variants |
+| B777 | ✔️ | Flight Factor | All variants |
+| B789 | ✔️ | Magknight | |
+| C172 | ✔️ | Laminar<br>Airfoillabs | Very basic profile.<br>Check height 500ft in IMC and 300ft in VMC |
+| CL60 | ✔️ | Hot Start | |
+| MD80 | ✔️ | Rotate | |
+| Q4XP | 🟡 | FlyJSim | Basic profile, needs update from developer |
 
-### Zibo
-:heavy_check_mark: B738
+Incompatible aircraft:
 
-### LevelUp
-:heavy_check_mark: B736 - B739
 
-### Toliss
-:heavy_check_mark: A319\
-:heavy_check_mark: A321\
-:heavy_check_mark: A346
+| ICAO Code | State | Developer | Note |
+| :--- |  :---: | :---: | ---: |
+| B738 | 🔴 | Laminar (default) | Only zibo 737-800 is supported |
+| B744 | 🔴 | Laminar (default) | Only Sparky 747-400 is supported |
 
-### IniBuilds
-:heavy_check_mark: A310\
-:heavy_check_mark: A300
 
-### Felis
-:heavy_check_mark: B742\
-_Note: It's required to set the approach speed in the MCP._\
-_Stay within -5/+10 knots of this speed._
-
-### Magknight
-:heavy_check_mark: B789
-
-### FlyJSim
-:heavy_check_mark: Q4XP\
-_Note: Very basic profile only. Not many datarefs available to read. Needs update from devs_\
-:heavy_check_mark: B732\
-:heavy_check_mark: B722\
-_Note: It's required to set the approach speed in the MCP._\
-_Stay within -5/+10 knots of this speed._
-
-### Sparky
-:heavy_check_mark: B744 v2\
-_Version 1 is **not** supported anymore_
-
-### Hot Start
-:heavy_check_mark: CL60\
-_Note: It's required to set the approach speed in the MCP._\
-_Stay within -5/+10 knots of this speed._
-
-### Just Flight
-:heavy_check_mark: BAE 146 (all variants)
-
-### IXEG
-:heavy_check_mark: B733
-
-### JarDesign
-:heavy_check_mark: BA330
-
-### Rotate
-:heavy_check_mark: MD80
-
-### Default / Laminar
-:x: B738\
-:x: B744\
-StableApproach can't tell the difference between the default 737/747 and zibo 737/sparky 747.
-Only those free add-ons are supported
 
