@@ -8,6 +8,14 @@ When you have StableApproach installed and running successfully:
 4) You can close the settings window, everything else is automatic
  
 ## Setup a new VA
+At the moment, there are two main features for VAs supported by StableApproach:
+- [VA specific aircraft profiles](https://github.com/Clamb94/StableApproach/wiki/Virtual-Airline-Integration#va-aircraft-profiles)
+- [Receiving reports from StableApproach](https://github.com/Clamb94/StableApproach/wiki/Virtual-Airline-Integration#receive-reports)
+
+Both of these features can be used independently.\
+For example, you might want to receive reports from your pilots, but don't want to have the hassle taking care of aircraft profiles.
+This can be set up using configuration files.
+
 In general, configuration files and aircraft profiles are stored and managed on GitHub, for StableApproach itself, but also for virtual airlines.
 
 1) To register a VA to be used with StableApproach, please create a free GitHub account for your VA. I recommend selecting your VA name as a username, since your members have to enter this username into StableApproach.\
@@ -26,7 +34,7 @@ There may be an additional ALPHA fork, this one is only used for internal testin
 
 ### plugin_version.json
 As different VAs may support different StableApproach features, each VA can define it own settings within the `plugin_version.json` file within their own fork.
-This file is loaded when StableApproach launches and is used to activate/deactive certain StableApproach features. It's parsed as pretty simple JSON and should be easy to edit. You, as an VA, can edit those values within the "va" section:
+This file is loaded when StableApproach launches and is used to activate/deactivate certain StableApproach features. It's parsed as pretty simple JSON and should be easy to edit. You, as an VA, can edit those values within the "va" section:
 
 `report_server.enabled`: `false` or `true`. Disable or enable sending of landing reports to your VA server. See below what is required to set this up\
 \
