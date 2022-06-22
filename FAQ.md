@@ -57,5 +57,11 @@ In case of a touch & go, a report should show up.
 
 ***
 
+**Q: Is there a version for MSFS/FS2020**?\
+A: Not yet. As of now (June '22), I'm waiting for SU10, which should add some features required by StableApproach.\
+Join the [Discord](http://discord.stableapproach.net/) to stay up to date.
+
+***
+
 Any other questions?\
 Join our [Discord](http://discord.stableapproach.net/)
