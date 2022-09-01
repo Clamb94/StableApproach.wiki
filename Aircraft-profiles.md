@@ -47,7 +47,6 @@ Incompatible aircraft:
 | :--- |  :---: | :---: | ---: |
 | B738 | 🔴 | Laminar (default) | Only zibo 737-800 is supported |
 | B744 | 🔴 | Laminar (default) | Only Sparky 747-400 is supported |
-| C208 | 🔴 | Thranda | ICAO and AUTHOR datarefs are both empty.<br>StableApproach cannot detect this aircraft.<br>Needs fix from dev |
 
 
 
