@@ -1,5 +1,5 @@
 ### Requirements
-→ Windows or macOS (no Linux at the moment, sorry)  
+→ Windows, macOS or Linux
 → X-Plane 11.50 or newer 
 → Works with all aircraft, including add-ons
 
