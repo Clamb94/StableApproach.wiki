@@ -58,7 +58,16 @@ In case of a touch & go, a report should show up.
 ***
 
 **Q: Is there a version for MSFS/FS2020**?\
-A: Not yet. As of now (Agust '23), It's work in progress and public release is expected for the end of this year
+A: Not yet. As of now (January '24), It's work in progress and public release is expected for mid '24
+
+***
+
+**Q: Why does StableApproach show different landing rate that other tools**?\
+A: There is no "correct" landing way of calculating the landing rate or touchdown g-forces.\
+Each tool uses their own specific formula, which may result in different results.\
+Many tools simply take the vertical speed reading at touchdown, which has many issues.\
+For example, it doesn't compensate for runway slope or even the inertia of the instruments.\
+That's why StableApproach a more complex way to calculate all those values, which should give quite accurate results.\
 
 ***
 
